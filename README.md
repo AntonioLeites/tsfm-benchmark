@@ -65,4 +65,4 @@ Chronos-Bolt and Prophet need no credentials and run locally on CPU.
 
 ---
 
-Antonio Leites — SAP S/4HANA & DevOps Practice Lead at Sulzer España. Personal project; views my own. Code released under MIT.
+Antonio Leites —  Personal project; views my own. Code released under MIT.
