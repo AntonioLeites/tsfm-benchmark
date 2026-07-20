@@ -1,0 +1,17 @@
+# Core
+pandas
+numpy
+matplotlib
+scikit-learn
+python-dotenv
+
+# Foundation models
+tabpfn-time-series>=1.1.0
+chronos-forecasting
+torch
+
+# Classical baseline
+prophet
+
+# Optional — TimeGPT (needs Enterprise plan or Azure deployment)
+nixtla

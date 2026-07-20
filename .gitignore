@@ -1,0 +1,14 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Generated figures (uncomment to keep them out of the repo)
+# fig_*.png
+
+# macOS
+.DS_Store
