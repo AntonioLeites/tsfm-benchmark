@@ -1,6 +1,6 @@
 # Time Series Foundation Models — Reproducible Benchmark (July 2026)
 
-Companion code for the article **[Foundation Models for Time Series, Part 2: SAP Built the Bridge](#)** — a hands-on comparison of zero-shot time series foundation models against a classical baseline, on both synthetic and real data.
+Companion code for the article **[[Foundation Models for Time Series, Part 2: SAP Built the Bridge](https://www.linkedin.com/pulse/foundation-models-time-series-part-2-sap-built-bridge-antonio-leites-5u7ke/)](#)** — a hands-on comparison of zero-shot time series foundation models against a classical baseline, on both synthetic and real data.
 
 ## What this benchmark does
 
